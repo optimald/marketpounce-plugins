@@ -1,0 +1,28 @@
+{
+  "name": "marketpounce",
+  "owner": {
+    "name": "Slickrock Holdings",
+    "email": "hello@marketpounce.com"
+  },
+  "metadata": {
+    "description": "MarketPounce Cursor plugins — per-tenant Growth Desk MCP",
+    "version": "1.0.0",
+    "pluginRoot": "plugins"
+  },
+  "plugins": [
+    {
+      "name": "marketpounce",
+      "source": "marketpounce",
+      "description": "Per-tenant Growth Desk MCP for brands you own",
+      "version": "1.0.0",
+      "author": {
+        "name": "Slickrock Holdings",
+        "email": "hello@marketpounce.com"
+      },
+      "homepage": "https://marketpounce.com",
+      "license": "MIT",
+      "keywords": ["mcp", "growth", "leads"],
+      "logo": "marketpounce/assets/logo.png"
+    }
+  ]
+}

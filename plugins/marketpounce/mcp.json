@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "marketpounce": {
+      "type": "http",
+      "url": "https://www.marketpounce.com/api/mcp/connector"
+    }
+  }
+}

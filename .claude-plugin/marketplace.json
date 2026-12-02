@@ -1,0 +1,21 @@
+{
+  "name": "marketpounce",
+  "owner": {
+    "name": "Slickrock Holdings",
+    "email": "hello@marketpounce.com"
+  },
+  "metadata": {
+    "description": "MarketPounce Claude Code plugins — per-tenant Growth Desk MCP",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "marketpounce",
+      "source": "./plugins/marketpounce",
+      "description": "Per-tenant Growth Desk MCP for brands you own: leads, email/SMS/social/calls, ads, SEO, reviews.",
+      "category": "productivity",
+      "homepage": "https://www.marketpounce.com/docs/mcp",
+      "keywords": ["mcp", "growth", "leads"]
+    }
+  ]
+}

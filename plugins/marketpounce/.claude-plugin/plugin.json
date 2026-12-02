@@ -1,0 +1,22 @@
+{
+  "name": "marketpounce",
+  "version": "1.1.0",
+  "description": "Per-tenant MarketPounce Growth Desk MCP: hunt and enrich leads, run email/SMS/social/calls, ads, SEO, and reviews for brands you own. OAuth via Clerk (no API keys in config).",
+  "author": {
+    "name": "Slickrock Holdings",
+    "email": "hello@marketpounce.com",
+    "url": "https://www.marketpounce.com"
+  },
+  "homepage": "https://www.marketpounce.com/docs/mcp",
+  "repository": "https://github.com/optimald/marketpounce-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "growth",
+    "leads",
+    "email",
+    "outbound",
+    "seo",
+    "ads"
+  ]
+}
