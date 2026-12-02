@@ -44,6 +44,16 @@ Ask the agent to run `whoami`, `list_brands`, then `set_brand`. Every tool works
 - Email respects mailbox caps, do-not-contact lists and role-address rules.
 - Writes are rate-limited and audit-logged.
 
+## Contact data and AI calls
+
+**Where lead contact data comes from.** Lead hunts and enrichment use Google Maps business listings, public company websites, and business contact data providers (Hunter.io, Findymail, Prospeo, and Exa web search). An AI model may read those public pages to pick out a company phone or email, or the name and title of an owner or manager. Customers can also import their own lists.
+
+**Legal basis.** MarketPounce holds business contact details of people in their work role on the basis of legitimate interests: helping businesses reach other businesses (GDPR Article 6(1)(f) and similar laws). Each customer is responsible for the outreach rules that apply to them, such as CAN-SPAM and the TCPA.
+
+**How a listed person opts out.** Anyone can have their email address or phone number removed for every MarketPounce customer at https://www.marketpounce.com/do-not-contact or by emailing support@marketpounce.com. Contact stops right away, and stored details are deleted within 30 days.
+
+**AI phone calls.** Calls placed with `ai_sdr_place_call` always open with "Hi, this is an AI assistant calling on behalf of <the brand>." The AI never claims to be human, and numbers on do-not-call lists are refused.
+
 ## Links
 
 - Docs: https://www.marketpounce.com/docs/mcp
