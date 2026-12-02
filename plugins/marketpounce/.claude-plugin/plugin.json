@@ -18,5 +18,7 @@
     "outbound",
     "seo",
     "ads"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.marketpounce.com/privacy"
 }
